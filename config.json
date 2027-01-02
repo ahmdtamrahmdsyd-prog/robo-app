@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "maintenance": {
+    "on": false,
+    "badge": "صيانة مجدولة",
+    "title": "روبو تحت الصيانة",
+    "subtitle": "رجّعنا لك بعد شوية 👋",
+    "cardTitle": "بنجهز التحديث",
+    "percent": 72,
+    "eta": "الوقت المتوقع: خمس دقايق",
+    "tags": [
+      "أسرع",
+      "أذكى",
+      "أخف"
+    ],
+    "footer": "شكراً لصبرك، هتلاقي كل حاجة زي ما هي"
+  },
+  "theme": {
+    "bgTop": "#3E0B0E",
+    "bgBottom": "#0A0203",
+    "accent": "#FF1E2D",
+    "accent2": "#D20814",
+    "glassFill": "#14FFFFFF",
+    "glassStroke": "#33FFFFFF",
+    "text": "#FFFFFF",
+    "muted": "#C9B7B9",
+    "fieldFill": "#1AFFFFFF",
+    "fieldStroke": "#26FFFFFF",
+    "aiBubble": "#1FFFFFFF",
+    "online": "#19C37D",
+    "radius": 28
+  },
+  "texts": {
+    "appName": "روبو",
+    "tagline": "مساعدك الذكي في جيبك",
+    "nameHint": "الاسم (إنجليزي)",
+    "passHint": "كلمة السر",
+    "pass2Hint": "تأكيد كلمة السر",
+    "signupBtn": "إنشاء الحساب",
+    "loginBtn": "دخول",
+    "googleSignup": "إنشاء حساب بجوجل",
+    "googleLogin": "الدخول بجوجل",
+    "haveAccount": "عندك حساب؟",
+    "noAccount": "مالكش حساب؟",
+    "login": "دخول",
+    "signup": "إنشاء حساب",
+    "drawerTitle": "الحساب",
+    "changePhoto": "تغيير الصورة",
+    "searchHint": "ابحث في محادثاتك...",
+    "chatsTitle": "المحادثات",
+    "noChats": "مفيش محادثات لسه",
+    "logout": "تسجيل الخروج",
+    "inputHint": "اكتب رسالتك...",
+    "today": "اليوم"
+  }
+}
